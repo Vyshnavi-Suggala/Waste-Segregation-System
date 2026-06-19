@@ -28,8 +28,6 @@ The Waste Segregation System is a web-based application that classifies waste im
 - CSS
 
 ## Project Structure
-
-```text
 Waste-Segregation-System/
 │
 ├── app.py
@@ -37,13 +35,18 @@ Waste-Segregation-System/
 ├── requirements.txt
 ├── README.md
 │
+├── dataset/
+│   ├── ORGANIC/
+│   ├── RECYCLABLE/
+│   └── NON_RECYCLABLE/
+│
 ├── templates/
 │   ├── upload.html
 │   └── result.html
 │
 ├── static/
 │   └── uploads/
-```
+
 
 ## Dataset
 
