@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Waste Classification System</title>
+
+    <!-- FORCE CSS REFRESH -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=999">
+ 
+</head>
+<body>
+
+<div class="main-container">
+    <div class="card">
+        <h1 style="color:pink;">Waste Classification System</h1>
+
+        <p class="subtitle">
+            Upload an image to classify waste into Organic, Recyclable or Non-Recyclable
+        </p>
+
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <input type="file" name="image" required><br><br>
+            <button type="submit">Classify Waste</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

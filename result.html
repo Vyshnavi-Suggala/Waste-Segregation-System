@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h2>Prediction Result</h2>
+
+<p><strong>{{ result_text }}</strong></p>
+
+{% if image %}
+<img src="{{ url_for('static', filename='uploads/' + image) }}" width="250">
+{% endif %}
+
+<br><br>
+<a href="/">Upload Another Image</a>
+
+</body>
+</html>
+
+
